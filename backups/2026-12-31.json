@@ -1,0 +1,2583 @@
+{
+  "nights": {
+    "2025-06-16-a": {
+      "games": {
+        "g1": {
+          "evan": 171
+        }
+      },
+      "people": {
+        "evan": 1
+      }
+    },
+    "2025-06-17-a": {
+      "games": {
+        "g1": {
+          "aaron": 159,
+          "danny": 99,
+          "ethan": 94,
+          "evan": 139,
+          "jared": 91
+        },
+        "g2": {
+          "aaron": 132,
+          "danny": 112,
+          "ethan": 93,
+          "evan": 109,
+          "jared": 88
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "danny": 3,
+        "ethan": 4,
+        "evan": 5,
+        "jared": 2
+      }
+    },
+    "2025-06-18-a": {
+      "games": {
+        "g1": {
+          "aaron": 152,
+          "aidan": 85,
+          "danny": 165,
+          "evan": 116,
+          "gabi": 125,
+          "jared": 108
+        },
+        "g2": {
+          "aaron": 145,
+          "danny": 116,
+          "gabi": 109,
+          "jared": 109
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "danny": 3,
+        "evan": 5,
+        "gabi": 6,
+        "jared": 2
+      }
+    },
+    "2025-06-23-a": {
+      "games": {
+        "g1": {
+          "aaron": 128,
+          "evan": 145,
+          "jared": 94,
+          "logan": 134
+        },
+        "g2": {
+          "aaron": 112,
+          "evan": 113,
+          "jared": 86,
+          "logan": 204
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "evan": 4,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2025-06-24-a": {
+      "games": {
+        "g1": {
+          "aaron": 160,
+          "ethan": 120,
+          "jared": 93,
+          "logan": 128
+        },
+        "g2": {
+          "aaron": 141,
+          "ethan": 99,
+          "jared": 89,
+          "logan": 139
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "ethan": 4,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2025-06-30-a": {
+      "games": {
+        "g1": {
+          "aaron": 132,
+          "ari": 34,
+          "danny": 143,
+          "ethan": 147,
+          "jared": 87,
+          "logan": 102
+        },
+        "g2": {
+          "aaron": 87,
+          "ari": 61,
+          "danny": 119,
+          "ethan": 139,
+          "jared": 122
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "ari": 6,
+        "danny": 4,
+        "ethan": 5,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2025-07-06-a": {
+      "games": {
+        "g1": {
+          "aaron": 156,
+          "evan": 95,
+          "jared": 114,
+          "logan": 148
+        },
+        "g2": {
+          "aaron": 120,
+          "evan": 114,
+          "jared": 112,
+          "logan": 136
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "evan": 4,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2025-07-07-a": {
+      "games": {
+        "g1": {
+          "aaron": 149,
+          "danny": 108,
+          "jared": 90,
+          "logan": 153
+        },
+        "g2": {
+          "aaron": 131,
+          "jared": 125,
+          "logan": 107
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "danny": 4,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2025-07-08-a": {
+      "games": {
+        "g1": {
+          "aaron": 138,
+          "jared": 75,
+          "logan": 107
+        },
+        "g2": {
+          "aaron": 145,
+          "jared": 94,
+          "logan": 139
+        },
+        "g3": {
+          "aaron": 96,
+          "jared": 80,
+          "logan": 168
+        },
+        "g4": {
+          "aaron": 124,
+          "jared": 96,
+          "logan": 100
+        },
+        "g5": {
+          "aaron": 144,
+          "jared": 142,
+          "logan": 139
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2025-07-09-a": {
+      "games": {
+        "g1": {
+          "aaron": 157,
+          "danny": 116,
+          "ethan": 92,
+          "logan": 109
+        },
+        "g2": {
+          "aaron": 132,
+          "danny": 189,
+          "ethan": 126,
+          "logan": 84
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "danny": 3,
+        "ethan": 4,
+        "logan": 2
+      }
+    },
+    "2025-07-10-a": {
+      "games": {
+        "g1": {
+          "aaron": 107,
+          "danny": 107,
+          "logan": 125
+        },
+        "g2": {
+          "aaron": 152,
+          "danny": 152,
+          "jared": 116,
+          "logan": 141
+        },
+        "g3": {
+          "aaron": 124,
+          "danny": 158,
+          "jared": 89,
+          "logan": 87
+        },
+        "g4": {
+          "aaron": 106,
+          "danny": 104,
+          "jared": 116,
+          "logan": 113
+        },
+        "g5": {
+          "aaron": 133,
+          "danny": 113,
+          "jared": 108,
+          "logan": 147
+        },
+        "g6": {
+          "aaron": 150,
+          "danny": 130,
+          "gabi": 78,
+          "jared": 105
+        },
+        "g7": {
+          "aaron": 143,
+          "danny": 138,
+          "gabi": 98,
+          "jared": 117
+        },
+        "g8": {
+          "aaron": 144,
+          "danny": 219,
+          "gabi": 92,
+          "jared": 122
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "danny": 4,
+        "gabi": 5,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2025-07-13-a": {
+      "games": {
+        "g1": {
+          "aaron": 165,
+          "danny": 109,
+          "ethan": 122,
+          "evan": 141,
+          "gabi": 115,
+          "jared": 100,
+          "logan": 117
+        },
+        "g2": {
+          "aaron": 96,
+          "danny": 168,
+          "ethan": 98,
+          "evan": 96,
+          "gabi": 80,
+          "jared": 119,
+          "logan": 176
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "danny": 4,
+        "ethan": 5,
+        "evan": 6,
+        "gabi": 7,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2025-07-15-a": {
+      "games": {
+        "g1": {
+          "aaron": 120,
+          "danny": 161,
+          "ethan": 90,
+          "evan": 82,
+          "jared": 99,
+          "logan": 107
+        },
+        "g2": {
+          "aaron": 134,
+          "aidan": 88,
+          "danny": 171,
+          "ethan": 91,
+          "evan": 87,
+          "jared": 95,
+          "logan": 127
+        },
+        "g3": {
+          "aaron": 129,
+          "danny": 124,
+          "ethan": 109,
+          "jared": 80
+        },
+        "g4": {
+          "aaron": 112,
+          "danny": 125
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 5,
+        "danny": 4,
+        "ethan": 6,
+        "evan": 7,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2025-07-16-a": {
+      "games": {
+        "g1": {
+          "aaron": 133,
+          "ethan": 113,
+          "evan": 130,
+          "jared": 115
+        },
+        "g2": {
+          "ethan": 137,
+          "jared": 72
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "ethan": 3,
+        "evan": 4,
+        "jared": 2
+      }
+    },
+    "2025-07-17-a": {
+      "games": {
+        "g1": {
+          "aaron": 101,
+          "danny": 177,
+          "ethan": 98,
+          "logan": 107
+        },
+        "g2": {
+          "aaron": 155,
+          "danny": 126,
+          "ethan": 98,
+          "logan": 93
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "danny": 3,
+        "ethan": 4,
+        "logan": 2
+      }
+    },
+    "2025-07-18-a": {
+      "games": {
+        "g1": {
+          "danny": 148,
+          "jared": 93
+        },
+        "g2": {
+          "danny": 136,
+          "jared": 99
+        }
+      },
+      "people": {
+        "danny": 2,
+        "jared": 1
+      }
+    },
+    "2025-07-19-a": {
+      "games": {
+        "g1": {
+          "aaron": 155,
+          "logan": 137
+        },
+        "g2": {
+          "aaron": 149,
+          "logan": 102
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "logan": 2
+      }
+    },
+    "2025-07-20-a": {
+      "games": {
+        "g1": {
+          "aaron": 169,
+          "aidan": 98,
+          "danny": 144,
+          "ethan": 92,
+          "evan": 93,
+          "jacqueline": 53,
+          "jared": 81,
+          "logan": 130
+        },
+        "g2": {
+          "aaron": 122,
+          "aidan": 108,
+          "danny": 151,
+          "ethan": 193,
+          "evan": 93,
+          "jacqueline": 57,
+          "jared": 130,
+          "logan": 130
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 5,
+        "danny": 4,
+        "ethan": 6,
+        "evan": 7,
+        "jacqueline": 8,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2025-07-21-a": {
+      "games": {
+        "g1": {
+          "aaron": 132,
+          "aidan": 73,
+          "ethan": 93,
+          "logan": 122
+        },
+        "g2": {
+          "aidan": 74,
+          "ethan": 100,
+          "logan": 141
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 3,
+        "ethan": 4,
+        "logan": 2
+      }
+    },
+    "2025-07-23-a": {
+      "games": {
+        "g1": {
+          "aaron": 111,
+          "aidan": 104,
+          "benoit": 83,
+          "danny": 140,
+          "ethan": 115
+        },
+        "g2": {
+          "aidan": 103,
+          "danny": 142,
+          "ethan": 111
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 3,
+        "benoit": 5,
+        "danny": 2,
+        "ethan": 4
+      }
+    },
+    "2025-07-27-a": {
+      "games": {
+        "g1": {
+          "aaron": 148,
+          "aidan": 96,
+          "danny": 131,
+          "ethan": 98,
+          "gabi": 84
+        },
+        "g2": {
+          "aaron": 120,
+          "aidan": 84,
+          "danny": 136,
+          "ethan": 111,
+          "gabi": 83
+        },
+        "g3": {
+          "aidan": 98,
+          "ethan": 98
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 3,
+        "danny": 2,
+        "ethan": 4,
+        "gabi": 5
+      }
+    },
+    "2025-07-28-a": {
+      "games": {
+        "g1": {
+          "aaron": 123,
+          "danny": 102
+        },
+        "g2": {
+          "aaron": 148,
+          "danny": 108
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "danny": 2
+      }
+    },
+    "2025-07-29-a": {
+      "games": {
+        "g1": {
+          "aaron": 165,
+          "logan": 151
+        },
+        "g2": {
+          "aaron": 122,
+          "logan": 137
+        },
+        "g3": {
+          "aaron": 225,
+          "logan": 117
+        },
+        "g4": {
+          "aaron": 131,
+          "logan": 116
+        },
+        "g5": {
+          "aaron": 124,
+          "logan": 132
+        },
+        "g6": {
+          "aaron": 139,
+          "logan": 131
+        },
+        "g7": {
+          "aaron": 120,
+          "aidan": 100,
+          "danny": 120,
+          "ethan": 113,
+          "logan": 114
+        },
+        "g8": {
+          "aaron": 110,
+          "aidan": 91,
+          "ethan": 86,
+          "logan": 123
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "danny": 3,
+        "ethan": 5,
+        "logan": 2
+      }
+    },
+    "2025-07-30-a": {
+      "games": {
+        "g1": {
+          "aaron": 138,
+          "aidan": 75
+        },
+        "g2": {
+          "aaron": 147,
+          "aidan": 76
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 2
+      }
+    },
+    "2025-07-31-a": {
+      "games": {
+        "g1": {
+          "aaron": 150,
+          "logan": 123
+        },
+        "g2": {
+          "aaron": 115,
+          "logan": 121
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "logan": 2
+      }
+    },
+    "2025-08-03-a": {
+      "games": {
+        "g1": {
+          "aaron": 134,
+          "logan": 99
+        },
+        "g2": {
+          "aaron": 153,
+          "logan": 122
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "logan": 2
+      }
+    },
+    "2025-08-04-a": {
+      "games": {
+        "g1": {
+          "aaron": 98,
+          "aidan": 119,
+          "alon": 99,
+          "benoit": 88,
+          "ethan": 108,
+          "gabi": 91,
+          "logan": 103
+        },
+        "g2": {
+          "aaron": 164,
+          "aidan": 84,
+          "alon": 101,
+          "benoit": 59,
+          "ethan": 95,
+          "logan": 125
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 3,
+        "alon": 5,
+        "benoit": 7,
+        "ethan": 4,
+        "gabi": 6,
+        "logan": 2
+      }
+    },
+    "2025-08-05-a": {
+      "games": {
+        "g1": {
+          "aaron": 113,
+          "alon": 98,
+          "ethan": 90,
+          "evan": 92,
+          "gabe": 68,
+          "gabi": 109,
+          "jared": 92,
+          "logan": 114
+        },
+        "g2": {
+          "aaron": 127,
+          "alon": 86,
+          "ethan": 130,
+          "evan": 117,
+          "gabe": 60,
+          "gabi": 100,
+          "jared": 108,
+          "logan": 112
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "alon": 5,
+        "ethan": 4,
+        "evan": 6,
+        "gabe": 8,
+        "gabi": 7,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2025-08-06-a": {
+      "games": {
+        "g1": {
+          "aaron": 126,
+          "aidan": 60,
+          "alon": 75,
+          "daniel": 61,
+          "ethan": 70,
+          "jared": 92,
+          "logan": 112
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "alon": 6,
+        "daniel": 7,
+        "ethan": 5,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2025-08-08-a": {
+      "games": {
+        "g1": {
+          "aaron": 128,
+          "logan": 100
+        },
+        "g2": {
+          "aaron": 129,
+          "logan": 158
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "logan": 2
+      }
+    },
+    "2025-08-09-a": {
+      "games": {
+        "g1": {
+          "aaron": 145,
+          "logan": 158
+        },
+        "g2": {
+          "aaron": 170,
+          "logan": 157
+        },
+        "g3": {
+          "aaron": 124,
+          "logan": 124
+        },
+        "g4": {
+          "aaron": 151,
+          "logan": 94
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "logan": 2
+      }
+    },
+    "2025-08-14-a": {
+      "games": {
+        "g1": {
+          "evan": 136,
+          "logan": 148
+        },
+        "g2": {
+          "evan": 127,
+          "logan": 103
+        }
+      },
+      "people": {
+        "evan": 2,
+        "logan": 1
+      }
+    },
+    "2025-08-16-a": {
+      "games": {
+        "g1": {
+          "aaron": 171,
+          "logan": 113
+        },
+        "g2": {
+          "aaron": 143,
+          "logan": 134
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "logan": 2
+      }
+    },
+    "2025-08-17-a": {
+      "games": {
+        "g1": {
+          "aaron": 152,
+          "alon": 95,
+          "elijah": 105,
+          "ethan": 132,
+          "jared": 117,
+          "logan": 131
+        },
+        "g2": {
+          "aaron": 134,
+          "alon": 104,
+          "elijah": 109,
+          "ethan": 139,
+          "jared": 79,
+          "logan": 133
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "alon": 5,
+        "elijah": 6,
+        "ethan": 4,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2025-08-18-a": {
+      "games": {
+        "g1": {
+          "aaron": 144,
+          "alon": 58,
+          "ethan": 125,
+          "jared": 127
+        },
+        "g2": {
+          "aaron": 159,
+          "alon": 90,
+          "ethan": 101,
+          "jared": 120
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "alon": 4,
+        "ethan": 3,
+        "jared": 2
+      }
+    },
+    "2025-08-20-a": {
+      "games": {
+        "g1": {
+          "aaron": 174,
+          "alon": 80,
+          "ben": 64,
+          "ethan": 109
+        },
+        "g2": {
+          "aaron": 167,
+          "alon": 59,
+          "ben": 95,
+          "ethan": 99
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "alon": 3,
+        "ben": 4,
+        "ethan": 2
+      }
+    },
+    "2025-11-26-a": {
+      "games": {
+        "g1": {
+          "aaron": 186,
+          "danny": 148,
+          "jared": 89
+        },
+        "g2": {
+          "aaron": 116,
+          "danny": 136,
+          "jared": 142
+        },
+        "g3": {
+          "aaron": 116,
+          "danny": 155,
+          "jared": 79
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "danny": 3,
+        "jared": 2
+      }
+    },
+    "2025-12-14-a": {
+      "games": {
+        "g1": {
+          "danny": 109,
+          "jared": 50
+        },
+        "g2": {
+          "danny": 194,
+          "jared": 111
+        },
+        "g3": {
+          "danny": 180,
+          "jared": 96
+        }
+      },
+      "people": {
+        "danny": 2,
+        "jared": 1
+      }
+    },
+    "2026-05-21-a": {
+      "games": {
+        "g1": {
+          "aaron": 136,
+          "logan": 109
+        },
+        "g2": {
+          "aaron": 118,
+          "logan": 102
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "logan": 2
+      }
+    },
+    "2026-05-26-a": {
+      "games": {
+        "g1": {
+          "aidan": 87,
+          "elijah": 105
+        },
+        "g2": {
+          "aidan": 120,
+          "elijah": 102
+        }
+      },
+      "people": {
+        "aidan": 1,
+        "elijah": 2
+      }
+    },
+    "2026-05-26-b": {
+      "games": {
+        "g1": {
+          "aaron": 149,
+          "evan": 109,
+          "logan": 126
+        },
+        "g2": {
+          "aaron": 149,
+          "evan": 98,
+          "logan": 104
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "evan": 3,
+        "logan": 2
+      }
+    },
+    "2026-05-27-a": {
+      "games": {
+        "g1": {
+          "aaron": 119,
+          "aidan": 67,
+          "alon": 89,
+          "elijah": 73,
+          "ethan": 88,
+          "evan": 125,
+          "jared": 113,
+          "logan": 125
+        },
+        "g2": {
+          "aaron": 99,
+          "aidan": 104,
+          "alon": 79,
+          "daniel": 118,
+          "elijah": 81,
+          "ethan": 111,
+          "evan": 126,
+          "jared": 90,
+          "logan": 151
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "alon": 6,
+        "daniel": 9,
+        "elijah": 8,
+        "ethan": 5,
+        "evan": 7,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-05-28-a": {
+      "games": {
+        "g1": {
+          "aaron": 127,
+          "aidan": 81,
+          "daniel": 95,
+          "danny": 108,
+          "ethan": 147,
+          "jared": 132,
+          "logan": 147
+        },
+        "g2": {
+          "aaron": 107,
+          "aidan": 86,
+          "daniel": 60,
+          "danny": 147,
+          "ethan": 60,
+          "jared": 120,
+          "logan": 140
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 5,
+        "daniel": 7,
+        "danny": 4,
+        "ethan": 6,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-05-31-a": {
+      "games": {
+        "g1": {
+          "aaron": 112,
+          "logan": 101
+        },
+        "g2": {
+          "aaron": 179,
+          "logan": 169
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "logan": 2
+      }
+    },
+    "2026-06-01-a": {
+      "games": {
+        "g1": {
+          "aaron": 132,
+          "alon": 146,
+          "danny": 100,
+          "jared": 105,
+          "logan": 137
+        },
+        "g2": {
+          "aaron": 113,
+          "alon": 85,
+          "danny": 117,
+          "jared": 119,
+          "logan": 114
+        },
+        "g3": {
+          "aaron": 133,
+          "danny": 110,
+          "jared": 126,
+          "logan": 97
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "alon": 5,
+        "danny": 4,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-06-02-a": {
+      "games": {
+        "g1": {
+          "aaron": 156,
+          "danny": 147,
+          "jared": 74,
+          "logan": 144
+        },
+        "g2": {
+          "aaron": 131,
+          "jared": 130,
+          "logan": 99
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "danny": 4,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-06-03-a": {
+      "games": {
+        "g1": {
+          "aaron": 147,
+          "aidan": 91,
+          "jared": 122
+        },
+        "g2": {
+          "aaron": 133,
+          "aidan": 84,
+          "jared": 83
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 3,
+        "jared": 2
+      }
+    },
+    "2026-06-04-a": {
+      "games": {
+        "g1": {
+          "aaron": 146,
+          "alon": 94,
+          "daniel": 72,
+          "danny": 118,
+          "jared": 98
+        },
+        "g2": {
+          "aaron": 164,
+          "alon": 108,
+          "daniel": 74,
+          "danny": 88,
+          "jared": 115
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "alon": 4,
+        "daniel": 5,
+        "danny": 3,
+        "jared": 2
+      }
+    },
+    "2026-06-05-a": {
+      "games": {
+        "g1": {
+          "aaron": 112,
+          "aidan": 67,
+          "danny": 123,
+          "elijah": 124,
+          "evan": 117,
+          "jared": 105
+        },
+        "g2": {
+          "aidan": 109,
+          "danny": 123,
+          "elijah": 151,
+          "evan": 115,
+          "jared": 120
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "danny": 3,
+        "elijah": 6,
+        "evan": 5,
+        "jared": 2
+      }
+    },
+    "2026-06-10-a": {
+      "games": {
+        "g1": {
+          "aaron": 151,
+          "aidan": 77,
+          "alon": 134,
+          "daniel": 92,
+          "danny": 146,
+          "jared": 105,
+          "logan": 80
+        },
+        "g2": {
+          "aidan": 65,
+          "alon": 85,
+          "danny": 150,
+          "jared": 139
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 5,
+        "alon": 6,
+        "daniel": 7,
+        "danny": 4,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-06-11-a": {
+      "games": {
+        "g1": {
+          "aaron": 149
+        },
+        "g2": {
+          "aaron": 148
+        },
+        "g3": {
+          "aaron": 127,
+          "aidan": 66,
+          "danny": 118,
+          "elijah": 88,
+          "evan": 133,
+          "jared": 118
+        },
+        "g4": {
+          "aidan": 71,
+          "danny": 104,
+          "elijah": 128,
+          "jared": 103
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "danny": 3,
+        "elijah": 6,
+        "evan": 5,
+        "jared": 2
+      }
+    },
+    "2026-06-12-a": {
+      "games": {
+        "g1": {
+          "aaron": 143,
+          "aidan": 87,
+          "elijah": 116,
+          "evan": 113,
+          "logan": 115
+        },
+        "g2": {
+          "aaron": 134,
+          "aidan": 98,
+          "elijah": 122,
+          "evan": 121,
+          "logan": 91
+        },
+        "g3": {
+          "aidan": 121,
+          "evan": 112
+        },
+        "g4": {
+          "aidan": 92,
+          "logan": 114
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 3,
+        "elijah": 5,
+        "evan": 4,
+        "logan": 2
+      }
+    },
+    "2026-06-14-a": {
+      "games": {
+        "g1": {
+          "aidan": 97,
+          "alex": 50,
+          "elijah": 121,
+          "jared": 83,
+          "logan": 133
+        },
+        "g2": {
+          "aidan": 91,
+          "alex": 76,
+          "elijah": 93,
+          "jared": 101,
+          "logan": 121
+        }
+      },
+      "people": {
+        "aidan": 3,
+        "alex": 5,
+        "elijah": 4,
+        "jared": 1,
+        "logan": 2
+      }
+    },
+    "2026-06-15-a": {
+      "games": {
+        "g1": {
+          "aaron": 121,
+          "aidan": 85,
+          "alex": 68,
+          "daniel": 99,
+          "elijah": 132,
+          "jared": 102,
+          "logan": 119
+        },
+        "g2": {
+          "aaron": 180,
+          "aidan": 96,
+          "alex": 58,
+          "daniel": 88,
+          "elijah": 138,
+          "jared": 113,
+          "logan": 139
+        },
+        "g3": {
+          "aaron": 126,
+          "aidan": 121,
+          "alex": 53,
+          "daniel": 68,
+          "elijah": 100,
+          "jared": 112
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "alex": 7,
+        "daniel": 6,
+        "elijah": 5,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-06-16-a": {
+      "games": {
+        "g1": {
+          "aaron": 153,
+          "aidan": 98,
+          "alon": 87,
+          "danny": 123,
+          "elijah": 115,
+          "jared": 71,
+          "logan": 141
+        },
+        "g2": {
+          "aaron": 143,
+          "aidan": 128,
+          "alon": 135,
+          "danny": 146,
+          "elijah": 119,
+          "jared": 107,
+          "logan": 121
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 5,
+        "alon": 6,
+        "danny": 4,
+        "elijah": 7,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-06-17-a": {
+      "games": {
+        "g1": {
+          "aaron": 153
+        },
+        "g2": {
+          "aaron": 157
+        },
+        "g3": {
+          "aaron": 159
+        }
+      },
+      "people": {
+        "aaron": 1
+      }
+    },
+    "2026-06-18-a": {
+      "games": {
+        "g1": {
+          "aaron": 144
+        },
+        "g2": {
+          "aaron": 169,
+          "aidan": 125,
+          "alon": 80,
+          "danny": 106,
+          "ethan": 91,
+          "evan": 126,
+          "jared": 98,
+          "logan": 106
+        },
+        "g3": {
+          "aaron": 148,
+          "aidan": 75,
+          "alon": 87,
+          "danny": 91,
+          "ethan": 93,
+          "evan": 42,
+          "jared": 103,
+          "logan": 115
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 5,
+        "alon": 7,
+        "danny": 4,
+        "ethan": 6,
+        "evan": 8,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-06-19-a": {
+      "games": {
+        "g1": {
+          "aidan": 97,
+          "danny": 156,
+          "jared": 108
+        },
+        "g2": {
+          "aidan": 113,
+          "danny": 115,
+          "jared": 87
+        }
+      },
+      "people": {
+        "aidan": 3,
+        "danny": 2,
+        "jared": 1
+      }
+    },
+    "2026-06-21-a": {
+      "games": {
+        "g1": {
+          "danny": 146,
+          "jared": 157
+        },
+        "g2": {
+          "danny": 125,
+          "jared": 96
+        },
+        "g3": {
+          "aidan": 77,
+          "danny": 147,
+          "jared": 105
+        },
+        "g4": {
+          "aidan": 131,
+          "danny": 97,
+          "jared": 128
+        }
+      },
+      "people": {
+        "aidan": 3,
+        "danny": 2,
+        "jared": 1
+      }
+    },
+    "2026-06-22-a": {
+      "games": {
+        "g1": {
+          "aaron": 134,
+          "aidan": 80,
+          "alon": 110,
+          "daniel": 82,
+          "danny": 100,
+          "jared": 97
+        },
+        "g2": {
+          "aaron": 138,
+          "aidan": 113,
+          "alon": 88,
+          "daniel": 84,
+          "danny": 138,
+          "jared": 102
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "alon": 5,
+        "daniel": 6,
+        "danny": 3,
+        "jared": 2
+      }
+    },
+    "2026-06-23-a": {
+      "games": {
+        "g1": {
+          "aaron": 132,
+          "alon": 95,
+          "daniel": 88,
+          "danny": 112,
+          "evan": 111,
+          "jared": 146
+        },
+        "g2": {
+          "aaron": 132,
+          "alon": 99,
+          "daniel": 78,
+          "danny": 116,
+          "evan": 89,
+          "jared": 95
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "alon": 4,
+        "daniel": 6,
+        "danny": 3,
+        "evan": 5,
+        "jared": 2
+      }
+    },
+    "2026-06-24-a": {
+      "games": {
+        "g1": {
+          "aaron": 141,
+          "daniel": 111,
+          "danny": 125,
+          "jared": 93
+        },
+        "g2": {
+          "aaron": 183,
+          "daniel": 71,
+          "danny": 135,
+          "jared": 89
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "daniel": 4,
+        "danny": 3,
+        "jared": 2
+      }
+    },
+    "2026-06-25-a": {
+      "games": {
+        "g1": {
+          "aaron": 117,
+          "aidan": 104,
+          "alon": 111,
+          "danny": 92,
+          "jared": 104
+        },
+        "g2": {
+          "aaron": 128,
+          "aidan": 100,
+          "alon": 106,
+          "danny": 139,
+          "jared": 107
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "alon": 5,
+        "danny": 3,
+        "jared": 2
+      }
+    },
+    "2026-06-26-a": {
+      "games": {
+        "g1": {
+          "alon": 98,
+          "danny": 119,
+          "ethan": 119,
+          "jared": 75,
+          "matan": 95
+        },
+        "g2": {
+          "alon": 86,
+          "danny": 103,
+          "ethan": 96,
+          "jared": 144,
+          "matan": 100
+        }
+      },
+      "people": {
+        "alon": 4,
+        "danny": 2,
+        "ethan": 3,
+        "jared": 1,
+        "matan": 5
+      }
+    },
+    "2026-06-26-b": {
+      "games": {
+        "g1": {
+          "aidan": 81,
+          "logan": 117
+        },
+        "g2": {
+          "aidan": 110,
+          "logan": 100
+        }
+      },
+      "people": {
+        "aidan": 2,
+        "logan": 1
+      }
+    },
+    "2026-06-28-a": {
+      "games": {
+        "g1": {
+          "aaron": 176,
+          "danny": 132,
+          "jared": 135,
+          "logan": 91
+        },
+        "g2": {
+          "aaron": 176,
+          "danny": 127,
+          "jared": 124,
+          "logan": 106
+        },
+        "g3": {
+          "jared": 106
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "danny": 4,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-06-29-a": {
+      "games": {
+        "g1": {
+          "aaron": 141,
+          "alon": 78,
+          "danny": 116,
+          "evan": 117,
+          "logan": 93,
+          "wyatt": 151
+        },
+        "g2": {
+          "aaron": 100,
+          "alon": 75,
+          "danny": 126,
+          "evan": 86,
+          "logan": 131,
+          "wyatt": 117
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "alon": 4,
+        "danny": 3,
+        "evan": 5,
+        "logan": 2,
+        "wyatt": 6
+      }
+    },
+    "2026-06-30-a": {
+      "games": {
+        "g1": {
+          "aaron": 116,
+          "aidan": 112,
+          "danny": 125,
+          "jared": 100,
+          "logan": 91
+        },
+        "g2": {
+          "aaron": 133,
+          "aidan": 151,
+          "danny": 110,
+          "jared": 126,
+          "logan": 97
+        },
+        "g3": {
+          "danny": 127,
+          "jared": 97
+        },
+        "g4": {
+          "danny": 127,
+          "jared": 103
+        },
+        "g5": {
+          "jared": 108
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 5,
+        "danny": 4,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-07-01-a": {
+      "games": {
+        "g1": {
+          "aidan": 103,
+          "jared": 130,
+          "logan": 126
+        },
+        "g2": {
+          "aidan": 110,
+          "jared": 90,
+          "logan": 101
+        }
+      },
+      "people": {
+        "aidan": 3,
+        "jared": 1,
+        "logan": 2
+      }
+    },
+    "2026-07-02-a": {
+      "games": {
+        "g1": {
+          "aaron": 158,
+          "alon": 111,
+          "danny": 168,
+          "matan": 129
+        },
+        "g2": {
+          "aaron": 163,
+          "alon": 69,
+          "danny": 107,
+          "matan": 101
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "alon": 3,
+        "danny": 2,
+        "matan": 4
+      }
+    },
+    "2026-07-03-a": {
+      "games": {
+        "g1": {
+          "danny": 131,
+          "evan": 124,
+          "jared": 88
+        },
+        "g2": {
+          "danny": 133,
+          "evan": 122,
+          "jared": 107
+        }
+      },
+      "people": {
+        "danny": 2,
+        "evan": 3,
+        "jared": 1
+      }
+    },
+    "2026-07-03-b": {
+      "games": {
+        "g1": {
+          "aaron": 163
+        },
+        "g2": {
+          "aaron": 187
+        }
+      },
+      "people": {
+        "aaron": 1
+      }
+    },
+    "2026-07-07-a": {
+      "games": {
+        "g1": {
+          "aaron": 128,
+          "aidan": 65,
+          "alon": 100,
+          "danny": 93,
+          "logan": 64
+        },
+        "g2": {
+          "aaron": 138,
+          "aidan": 101,
+          "alon": 96,
+          "danny": 89,
+          "logan": 117
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "alon": 5,
+        "danny": 3,
+        "logan": 2
+      }
+    },
+    "2026-07-08-a": {
+      "games": {
+        "g1": {
+          "aaron": 162,
+          "aidan": 56,
+          "alon": 106,
+          "jared": 115,
+          "logan": 129
+        },
+        "g2": {
+          "aaron": 126,
+          "aidan": 117,
+          "alon": 89,
+          "jared": 105,
+          "logan": 187
+        },
+        "g3": {
+          "aaron": 137,
+          "jared": 99
+        },
+        "g4": {
+          "aaron": 157,
+          "alon": 127,
+          "jared": 123
+        },
+        "g5": {
+          "aaron": 171,
+          "alon": 95,
+          "jared": 116
+        },
+        "g6": {
+          "alon": 87
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "alon": 5,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-07-10-a": {
+      "games": {
+        "g1": {
+          "aaron": 183,
+          "ethan": 96,
+          "jared": 99
+        },
+        "g2": {
+          "aaron": 125,
+          "ethan": 102,
+          "jared": 102
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "ethan": 3,
+        "jared": 2
+      }
+    },
+    "2026-07-11-a": {
+      "games": {
+        "g1": {
+          "aaron": 192,
+          "aidan": 73,
+          "logan": 101
+        },
+        "g2": {
+          "aaron": 145,
+          "aidan": 68,
+          "logan": 93
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 3,
+        "logan": 2
+      }
+    },
+    "2026-07-12-a": {
+      "games": {
+        "g1": {
+          "aaron": 151,
+          "aidan": 87,
+          "alon": 104,
+          "jacqueline": 45,
+          "jared": 95,
+          "logan": 164,
+          "matan": 142
+        },
+        "g2": {
+          "aaron": 139,
+          "aidan": 119,
+          "alon": 100,
+          "jacqueline": 48,
+          "jared": 142,
+          "logan": 127,
+          "matan": 137
+        },
+        "g3": {
+          "aaron": 153,
+          "alon": 99,
+          "jared": 104,
+          "logan": 151
+        },
+        "g4": {
+          "jared": 109
+        },
+        "g5": {
+          "jared": 138
+        },
+        "g6": {
+          "jared": 103
+        },
+        "g7": {
+          "jared": 136
+        },
+        "g8": {
+          "jared": 140
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "alon": 5,
+        "jacqueline": 7,
+        "jared": 2,
+        "logan": 3,
+        "matan": 6
+      }
+    },
+    "2026-07-13-a": {
+      "games": {
+        "g1": {
+          "elijah": 149
+        },
+        "g2": {
+          "elijah": 147
+        },
+        "g3": {
+          "elijah": 146
+        },
+        "g4": {
+          "elijah": 152
+        }
+      },
+      "people": {
+        "elijah": 1
+      }
+    },
+    "2026-07-13-b": {
+      "games": {
+        "g1": {
+          "danny": 101,
+          "jared": 98
+        },
+        "g2": {
+          "danny": 75,
+          "jared": 105
+        }
+      },
+      "people": {
+        "danny": 2,
+        "jared": 1
+      }
+    },
+    "2026-07-15-a": {
+      "games": {
+        "g1": {
+          "aaron": 136,
+          "aidan": 125,
+          "logan": 116,
+          "matan": 129
+        },
+        "g2": {
+          "aaron": 189,
+          "aidan": 83,
+          "logan": 155,
+          "matan": 99
+        },
+        "g3": {
+          "aaron": 171,
+          "logan": 137
+        },
+        "g4": {
+          "aaron": 132,
+          "logan": 137
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 3,
+        "logan": 2,
+        "matan": 4
+      }
+    },
+    "2026-07-16-a": {
+      "games": {
+        "g1": {
+          "aaron": 125,
+          "danny": 111,
+          "jared": 146,
+          "logan": 141
+        },
+        "g2": {
+          "aaron": 199,
+          "danny": 107,
+          "jared": 167,
+          "logan": 132
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "danny": 4,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-07-19-a": {
+      "games": {
+        "g1": {
+          "aaron": 144,
+          "aidan": 61,
+          "alon": 112,
+          "danny": 153,
+          "jared": 152
+        },
+        "g2": {
+          "aaron": 179,
+          "aidan": 52,
+          "alon": 61,
+          "danny": 91,
+          "jared": 114
+        },
+        "g3": {
+          "jared": 93
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "alon": 5,
+        "danny": 3,
+        "jared": 2
+      }
+    },
+    "2026-07-19-b": {
+      "games": {
+        "g1": {
+          "elijah": 113
+        },
+        "g2": {
+          "elijah": 136
+        }
+      },
+      "people": {
+        "elijah": 1
+      }
+    },
+    "2026-07-21-a": {
+      "games": {
+        "g1": {
+          "aaron": 132,
+          "alon": 75,
+          "gidi": 56,
+          "jared": 114,
+          "matan": 153
+        },
+        "g2": {
+          "aaron": 143,
+          "alon": 95,
+          "gidi": 89,
+          "jared": 133,
+          "matan": 126
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "alon": 3,
+        "gidi": 5,
+        "jared": 2,
+        "matan": 4
+      }
+    },
+    "2026-07-22-a": {
+      "games": {
+        "g1": {
+          "danny": 90,
+          "jared": 103,
+          "matan": 117
+        },
+        "g2": {
+          "danny": 91,
+          "jared": 129,
+          "matan": 130
+        }
+      },
+      "people": {
+        "danny": 2,
+        "jared": 1,
+        "matan": 3
+      }
+    },
+    "2026-07-22-b": {
+      "games": {
+        "g1": {
+          "aidan": 81,
+          "evan": 99,
+          "logan": 146
+        },
+        "g2": {
+          "aidan": 107,
+          "evan": 116,
+          "logan": 141
+        }
+      },
+      "people": {
+        "aidan": 2,
+        "evan": 3,
+        "logan": 1
+      }
+    },
+    "2026-07-23-a": {
+      "games": {
+        "g1": {
+          "aaron": 156,
+          "danny": 150,
+          "logan": 141
+        },
+        "g2": {
+          "aaron": 159,
+          "danny": 99,
+          "logan": 91
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "danny": 3,
+        "logan": 2
+      }
+    },
+    "2026-07-25-a": {
+      "games": {
+        "g1": {
+          "aaron": 173
+        },
+        "g2": {
+          "aaron": 169
+        },
+        "g3": {
+          "aaron": 138
+        }
+      },
+      "people": {
+        "aaron": 1
+      }
+    },
+    "2026-07-28-a": {
+      "games": {
+        "g1": {
+          "aaron": 188
+        },
+        "g2": {
+          "aaron": 108,
+          "aidan": 68,
+          "jared": 97
+        },
+        "g3": {
+          "aaron": 155,
+          "aidan": 83,
+          "jared": 115
+        },
+        "g4": {
+          "jared": 116
+        },
+        "g5": {
+          "jared": 112
+        },
+        "g6": {
+          "jared": 120
+        },
+        "g7": {
+          "jared": 96
+        },
+        "g8": {
+          "jared": 100
+        },
+        "g9": {
+          "jared": 163
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 3,
+        "jared": 2
+      }
+    },
+    "2026-07-30-a": {
+      "games": {
+        "g1": {
+          "aaron": 118,
+          "evan": 106,
+          "gabi": 64,
+          "jared": 86,
+          "logan": 130
+        },
+        "g2": {
+          "aaron": 168,
+          "evan": 100,
+          "gabi": 76,
+          "jared": 108,
+          "logan": 137
+        },
+        "g3": {
+          "jared": 118
+        },
+        "g4": {
+          "jared": 127
+        },
+        "g5": {
+          "jared": 114
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "evan": 4,
+        "gabi": 5,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-07-31-a": {
+      "games": {
+        "g1": {
+          "logan": 95
+        },
+        "g2": {
+          "aaron": 157,
+          "logan": 135
+        },
+        "g3": {
+          "aaron": 171,
+          "logan": 147
+        },
+        "g4": {
+          "aaron": 196,
+          "logan": 125
+        },
+        "g5": {
+          "aaron": 124,
+          "logan": 158
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "logan": 2
+      }
+    },
+    "2026-08-01-a": {
+      "games": {
+        "g1": {
+          "aidan": 95
+        },
+        "g2": {
+          "aidan": 98
+        },
+        "g3": {
+          "aidan": 121
+        }
+      },
+      "people": {
+        "aidan": 1
+      }
+    },
+    "2026-08-02-a": {
+      "games": {
+        "g1": {
+          "aaron": 120,
+          "alon": 77,
+          "ethan": 132,
+          "evan": 155,
+          "jared": 117,
+          "logan": 135
+        },
+        "g2": {
+          "aaron": 142,
+          "alon": 87,
+          "ethan": 82,
+          "evan": 125,
+          "jared": 94,
+          "logan": 109
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "alon": 5,
+        "ethan": 4,
+        "evan": 6,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-08-05-a": {
+      "games": {
+        "g1": {
+          "aaron": 111,
+          "aidan": 73,
+          "alon": 72,
+          "jared": 97,
+          "logan": 139
+        },
+        "g2": {
+          "aaron": 110,
+          "aidan": 60,
+          "alon": 113,
+          "jared": 131,
+          "logan": 138
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "alon": 5,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-08-11-a": {
+      "games": {
+        "g1": {
+          "aaron": 128,
+          "aidan": 78,
+          "ethan": 104,
+          "jared": 136,
+          "logan": 100
+        },
+        "g2": {
+          "aaron": 153,
+          "aidan": 66,
+          "ethan": 108,
+          "jared": 96,
+          "logan": 131
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 4,
+        "ethan": 5,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-08-12-a": {
+      "games": {
+        "g1": {
+          "aaron": 156,
+          "aidan": 99,
+          "danny": 101,
+          "ethan": 98,
+          "jared": 126,
+          "logan": 137
+        },
+        "g2": {
+          "aaron": 160,
+          "aidan": 132,
+          "danny": 106,
+          "ethan": 90,
+          "jared": 127,
+          "logan": 115
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "aidan": 5,
+        "danny": 4,
+        "ethan": 6,
+        "jared": 2,
+        "logan": 3
+      }
+    },
+    "2026-08-16-a": {
+      "games": {
+        "g1": {
+          "alon": 77,
+          "elijah": 124,
+          "ethan": 141,
+          "evan": 126,
+          "jared": 132,
+          "logan": 70,
+          "wyatt": 150
+        },
+        "g2": {
+          "alon": 124,
+          "elijah": 114,
+          "ethan": 120,
+          "evan": 126,
+          "jared": 115,
+          "logan": 116,
+          "wyatt": 128
+        }
+      },
+      "people": {
+        "alon": 4,
+        "elijah": 6,
+        "ethan": 3,
+        "evan": 5,
+        "jared": 1,
+        "logan": 2,
+        "wyatt": 7
+      }
+    },
+    "2026-08-17-a": {
+      "games": {
+        "g1": {
+          "aidan": 59,
+          "alon": 59,
+          "errol": 71,
+          "ethan": 83,
+          "jared": 109,
+          "noah-h": 102
+        }
+      },
+      "people": {
+        "aidan": 2,
+        "alon": 4,
+        "errol": 6,
+        "ethan": 3,
+        "jared": 1,
+        "noah-h": 5
+      }
+    },
+    "2026-08-18-a": {
+      "games": {
+        "g1": {
+          "aidan": 77,
+          "alon": 106,
+          "errol": 49,
+          "ethan": 111,
+          "noah-h": 90
+        },
+        "g2": {
+          "noah-h": 102
+        }
+      },
+      "people": {
+        "aidan": 1,
+        "alon": 3,
+        "errol": 5,
+        "ethan": 2,
+        "noah-h": 4
+      }
+    },
+    "2026-08-20-a": {
+      "games": {
+        "g1": {
+          "elias": 71,
+          "ethan": 115,
+          "jared": 111
+        },
+        "g2": {
+          "elias": 77,
+          "ethan": 121,
+          "jared": 119
+        }
+      },
+      "people": {
+        "elias": 3,
+        "ethan": 2,
+        "jared": 1
+      }
+    },
+    "2026-12-23-a": {
+      "games": {
+        "g1": {
+          "aaron": 127,
+          "danny": 88,
+          "jared": 93
+        },
+        "g2": {
+          "aaron": 163,
+          "danny": 133,
+          "jared": 153
+        },
+        "g3": {
+          "aaron": 179,
+          "danny": 64,
+          "jared": 128
+        },
+        "g4": {
+          "aaron": 145,
+          "danny": 100,
+          "jared": 156
+        },
+        "g5": {
+          "aaron": 145,
+          "danny": 113,
+          "jared": 119
+        }
+      },
+      "people": {
+        "aaron": 1,
+        "danny": 3,
+        "jared": 2
+      }
+    }
+  },
+  "players": {
+    "aaron": {
+      "name": "Aaron"
+    },
+    "aidan": {
+      "name": "Aidan"
+    },
+    "alex": {
+      "name": "Alex"
+    },
+    "alon": {
+      "name": "Alon"
+    },
+    "ari": {
+      "name": "Ari"
+    },
+    "ben": {
+      "name": "Ben"
+    },
+    "benoit": {
+      "name": "Benoit"
+    },
+    "daniel": {
+      "name": "Daniel"
+    },
+    "danny": {
+      "name": "Danny"
+    },
+    "elias": {
+      "name": "Elias"
+    },
+    "elijah": {
+      "name": "Elijah"
+    },
+    "errol": {
+      "name": "Errol"
+    },
+    "ethan": {
+      "name": "Ethan"
+    },
+    "evan": {
+      "name": "Evan"
+    },
+    "gabe": {
+      "name": "Gabe"
+    },
+    "gabi": {
+      "name": "Gabi"
+    },
+    "gidi": {
+      "name": "Gidi"
+    },
+    "jacqueline": {
+      "name": "Jacqueline"
+    },
+    "jared": {
+      "name": "Jared"
+    },
+    "logan": {
+      "name": "Logan"
+    },
+    "matan": {
+      "name": "Matan"
+    },
+    "noah-h": {
+      "name": "Noah H"
+    },
+    "wyatt": {
+      "name": "Wyatt"
+    }
+  }
+}
