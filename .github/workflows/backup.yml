@@ -1,0 +1,30 @@
+name: Daily backup of the scores
+on:
+  schedule:
+    - cron: "17 10 * * *"   # about 6 AM in New York
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Save a copy if anything changed
+        run: |
+          set -euo pipefail
+          mkdir -p backups
+          curl -fsS --retry 3 "https://bowling-api-f6d1d-default-rtdb.firebaseio.com/v2.json" | jq -S . > /tmp/now.json
+          test "$(jq '.nights | length' /tmp/now.json)" -gt 0 || { echo "The database is empty, so the last good backup is kept."; exit 1; }
+          last=$(ls backups/*.json 2>/dev/null | tail -1 || true)
+          if [ -n "$last" ] && cmp -s "$last" /tmp/now.json; then
+            # GitHub turns off schedules after 60 quiet days, so leave a mark once a month.
+            [ "$(date +%d)" = "01" ] || { echo "No change since $last"; exit 0; }
+            date -u +%F > backups/last-checked.txt
+          else
+            cp /tmp/now.json "backups/$(date -u +%F).json"
+          fi
+          git config user.name "Score backup"
+          git config user.email "actions@users.noreply.github.com"
+          git add backups
+          git diff --cached --quiet || { git commit -m "Back up scores"; git push; }
